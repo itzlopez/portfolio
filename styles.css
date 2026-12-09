@@ -1,0 +1,202 @@
+:root {
+    --color-primary: #2d225a;
+    --color-white-rgb: 255, 255, 255;
+    --color-border-divider: #f2f0f7;
+    --color-text-primary: #1e1b2e;
+    --color-text-secondary: #534d69;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f7fa;
+    color: var(--color-text-primary);
+}
+
+.header {
+    text-align: center;
+    background: var(--color-primary);
+    color: white;
+    padding: 30px 20px;
+}
+
+.profile-img {
+    width: 120px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.contact a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.social-links {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-separator {
+    color: rgba(var(--color-white-rgb), 0.5);
+    font-size: 1.2rem;
+}
+
+.btn-social {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: white !important;
+    background: rgba(var(--color-white-rgb), 0.1);
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: 1px solid rgba(var(--color-white-rgb), 0.2);
+    transition: all 0.3s ease;
+}
+
+.btn-social:hover {
+    background: rgba(var(--color-white-rgb), 0.2);
+    transform: translateY(-2px);
+}
+
+section {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    border-bottom: 2px solid var(--color-primary);
+    padding-bottom: 5px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+ul {
+    padding-left: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    margin: 5px 0 15px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: var(--color-primary);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: all 0.2s;
+}
+
+button:hover {
+    background: #334155;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--color-primary);
+    padding: 8px 13px;
+    border: 2px solid var(--color-primary);
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-outline:hover {
+    background: var(--color-primary);
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--color-primary);
+    color: white;
+    margin-top: 30px;
+}
+
+/* Estilo de las etiquetas (Badges) */
+
+.tech-badge:hover {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.tech-stack {
+    margin-top: 25px; /* Espacio extra arriba de las etiquetas */
+    padding-top: 15px;
+    border-top: 1px solid var(--color-border-divider); /* Una línea muy sutil para separar */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px; /* Espacio horizontal y vertical entre badges */
+}
+
+.tech-badge {
+    background-color: var(--color-border-divider);
+    color: var(--color-text-secondary);
+    font-size: 0.85rem;
+    padding: 6px 14px; /* Un poco más grandes */
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+    white-space: nowrap; /* Evita que una tecnología se parta en dos líneas */
+}
+
+/* Espaciado entre grupos de habilidades */
+.skill-group {
+    margin-bottom: 20px;
+}
+
+.skill-group strong {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--color-primary);
+    font-size: 1rem;
+}
+
+.skills-list {
+    list-style: none;
+    padding-left: 10px;
+    margin: 10px 0 20px 0;
+    display: grid;
+    /* Crea columnas de al menos 180px de ancho */
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 8px;
+}
+
+.skills-list li {
+    position: relative;
+    padding-left: 15px;
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+}
+
+.skills-list li::before {
+    content: "•";
+    color: var(--color-primary);
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}

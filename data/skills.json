@@ -1,0 +1,26 @@
+[
+  {
+    "categoria": "Lenguajes",
+    "items": ["Python", "Dart", "Swift", "Java", "SQL", "XML"]
+  },
+  {
+    "categoria": "Tecnologías",
+    "items": ["Odoo", "Flutter", "Docker", "Git", "Linux", "PostgreSQL", "MySQL", "SQLite", "xCode 15", "REST APIs"]
+  },
+  {
+    "categoria": "Idiomas",
+    "items": ["Español (Nativo)", "Inglés (A2)"]
+  },
+  {
+    "categoria": "Soft Skills",
+    "items": [
+      "Pensamiento analítico", 
+      "Resolución de problemas", 
+      "Comunicación efectiva", 
+      "Trabajo en equipo", 
+      "Adaptabilidad", 
+      "Gestión del tiempo",
+      "Desarrollo Front End Responsivo"
+    ]
+  }
+]
