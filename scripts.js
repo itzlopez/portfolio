@@ -66,9 +66,9 @@ fetch('data/education.json')
             const card = document.createElement('div');
             card.className = 'card';
             card.innerHTML = `
-                <h3>${edu.titulo}</h3>
-                <span>${edu.fecha}</span>
-                <p>${edu.institucion}</p>
+                <h3>${edu.career}</h3>
+                <span>${edu.date}</span>
+                <p>${edu.institution}</p>
             `;
             container.appendChild(card);
         });
@@ -87,17 +87,17 @@ fetch('data/experience.json')
             card.className = 'card';
             
             // Generar lista de tareas
-            const listItems = job.tareas.map(tarea => `<li>${tarea}</li>`).join('');
+            const listItems = job.tasks.map(task => `<li>${task}</li>`).join('');
             
             // Generar "badges" de tecnologías
-            const techBadges = job.tecnologias ? job.tecnologias.map(tech => 
+            const techBadges = job.technologies ? job.technologies.map(tech => 
                 `<span class="tech-badge">${tech}</span>`
             ).join('') : '';
             
             card.innerHTML = `
-                <h3>${job.rol}</h3>
-                <span>${job.fecha}</span>
-                <p><strong>${job.empresa}</strong> | ${job.ubicacion} • <em>${job.modalidad}</em></p>
+                <h3>${job.position}</h3>
+                <span>${job.date}</span>
+                <p><strong>${job.company}</strong> | ${job.location} • <em>${job.modality}</em></p>
                 <ul>${listItems}</ul>
                 <div class="tech-stack">
                     ${techBadges}
@@ -131,7 +131,7 @@ fetch('data/skills.json')
             const skillGroup = document.createElement('div');
             skillGroup.className = 'skill-group';
             skillGroup.innerHTML = `
-                <strong>${skill.categoria}:</strong>
+                <strong>${skill.category}:</strong>
                 <ul class="skills-list">
                     ${listItemsHTML}
                 </ul>

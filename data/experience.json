@@ -1,55 +1,55 @@
 [
   {
-    "rol": "Ingeniero de Software",
-    "fecha": "Agosto 2024 - Diciembre 2025",
-    "empresa": "Instituto de Ingeniería UNAM",
-    "ubicacion": "Ciudad de México",
-    "modalidad": "Remoto",
-    "tareas": [
+    "position": "Ingeniero de Software",
+    "date": "Agosto 2024 - Diciembre 2025",
+    "company": "Instituto de Ingeniería UNAM",
+    "location": "Ciudad de México",
+    "modality": "Remoto",
+    "tasks": [
       "Desarrollo y mantenimiento de lógica backend para reportes financieros, alineados a normativas vigentes CONAC.",
       "Implementación de integraciones con servicios web (APIs), incluyendo validaciones, manejo de errores y procesamiento de datos.",
       "Diseño y optimización de scripts para depuración y consistencia de información en base de datos.",
       "Desarrollo de layouts de importación/exportación para interoperabilidad con sistemas externos.",
       "Mejora continua de procesos y servicios, asegurando integridad, rendimiento y correcta afectación de la información."
     ],
-    "tecnologias": ["Odoo", "Python", "PostgreSQL", "Linux", "XML", "Git"]
+    "technologies": ["Odoo", "Python", "PostgreSQL", "Linux", "XML", "Git"]
   },
   {
-    "rol": "Desarrollador iOS",
-    "fecha": "2023 - 2024",
-    "empresa": "Ennovasoft",
-    "ubicacion": "Tuxtla Gutiérrez, Chiapas",
-    "modalidad": "Remoto",
-    "tareas": [
+    "position": "Desarrollador iOS",
+    "date": "2023 - 2024",
+    "company": "Ennovasoft",
+    "location": "Tuxtla Gutiérrez, Chiapas",
+    "modality": "Remoto",
+    "tasks": [
       "Desarrollo de funcionalidades para aplicaciones iOS, utilizando Swift 5 y xCode 15 para optimizar la interfaz de usuario y la experiencia en el frontend.",
       "Integración de Servicios y consumo de APIs, asegurando una comunicación fluida entre el cliente y las herramientas internas de la empresa.",
       "Colaboración con el equipo de backend, participando activamente en la definición de requerimientos técnicos para proyectos externos."
     ],
-    "tecnologias": ["Swift", "xCode", "Java", "SQLite", "Miro", "Figma"]
+    "technologies": ["Swift", "xCode", "Java", "SQLite", "Miro", "Figma"]
   },
   {
-    "rol": "Desarrollador Móvil Flutter",
-    "fecha": "2022 - 2023",
-    "empresa": "Ennovasoft",
-    "ubicacion": "Tuxtla Gutiérrez, Chiapas",
-    "modalidad": "Remoto",
-    "tareas": [
+    "position": "Desarrollador Móvil Flutter",
+    "date": "2022 - 2023",
+    "company": "Ennovasoft",
+    "location": "Tuxtla Gutiérrez, Chiapas",
+    "modality": "Remoto",
+    "tasks": [
       "Desarrollo móvil multiplataforma en proyectos internos y externos, implementando interfaces de usuario con Flutter y Dart e integrando  lógica de negocio mediante servicios backend en Java.",
       "Análisis y gestión de Casos de Uso (CSU) para alinear requerimientos funcionales, optimizando la eficiencia en la integración de recursos y flujos de trabajo en equipo.",
       "Actualización técnica continua en ecosistemas móviles, aplicando mejores prácticas de diseño UI/UX y arquitectura Flutter adquiridas mediante capacitación continua."
     ],
-    "tecnologias": ["Flutter", "Dart", "Java", "SQLite", "Miro", "Figma"]
+    "technologies": ["Flutter", "Dart", "Java", "SQLite", "Miro", "Figma"]
   },
   {
-    "rol": "Pasante de Ingeniería",
-    "fecha": "2021 - 2022",
-    "empresa": "Flexpick S.A. de C.V.",
-    "ubicacion": "Ciudad de México",
-    "modalidad": "Remoto",
-    "tareas": [
+    "position": "Pasante de Ingeniería",
+    "date": "2021 - 2022",
+    "company": "Flexpick S.A. de C.V.",
+    "location": "Ciudad de México",
+    "modality": "Remoto",
+    "tasks": [
       "Investigación y desarrollo de soluciones de Inteligencia Artificial mediante técnicas de Machine Learning para la detección automatizada y extración de datos desde archivos de texto.",
       "Arquitectura Full-stack en Python y MySQL, integrando la interfaz y la lógica de la base de datos para optimizar flujos de trabajo y reducir tiempos operativos."
     ],
-    "tecnologias": ["Python", "MySQL", "PhpMyAdmin", "MySQL Workbench", "Bizagi Process Modeler", "Miro", "Pycharm", "StarUML", "Librerías implementadas: Tkinter, MySQL Connector-Python, Pytesseract, PyPDF2"]
+    "technologies": ["Python", "MySQL", "PhpMyAdmin", "MySQL Workbench", "Bizagi Process Modeler", "Miro", "Pycharm", "StarUML", "Librerías implementadas: Tkinter, MySQL Connector-Python, Pytesseract, PyPDF2"]
   }
 ]

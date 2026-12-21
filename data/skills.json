@@ -1,18 +1,18 @@
 [
   {
-    "categoria": "Lenguajes",
+    "category": "Lenguajes",
     "items": ["Python", "Dart", "Swift", "Java", "SQL", "XML"]
   },
   {
-    "categoria": "Tecnologías",
+    "category": "Tecnologías",
     "items": ["Odoo", "Flutter", "Docker", "Git", "Linux", "PostgreSQL", "MySQL", "SQLite", "xCode 15", "REST APIs"]
   },
   {
-    "categoria": "Idiomas",
+    "category": "Idiomas",
     "items": ["Español (Nativo)", "Inglés (A2)"]
   },
   {
-    "categoria": "Soft Skills",
+    "category": "Soft Skills",
     "items": [
       "Pensamiento analítico", 
       "Resolución de problemas", 
